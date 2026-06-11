@@ -1,0 +1,144 @@
+.login-page {
+    height: 100vh;
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.login-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.login-image {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f7fc;
+}
+
+.login-image img {
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-form-wrapper {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.login-form h2{
+    font-weight: 700;
+    color: #6a1b9a;
+    font-size: 28px;
+}
+.login-form button{
+    background-color: #6a1b9a;
+    color: white;
+}
+.login-form button:hover{
+    background-color: #6a1b9a;
+    color: white;
+}
+
+.login-form input.form-control {
+    height: 45px;
+    font-size: 15px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    transition: border-color 0.3s ease;
+}
+
+.login-form input.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: none;
+}
+
+.invalid-feedback {
+    font-size: 13px;
+}
+
+.forgot-link {
+    font-size: 0.9rem;
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.btn-login {
+    background-color: #0d47a1;
+    color: #ffffff;
+    font-weight: bold;
+    height: 45px;
+    border: none;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #1565c0;
+}
+
+.signup-link {
+    display: block;
+    margin-top: 20px;
+    font-size: 0.95rem;
+    color: #0d47a1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.signup-link:hover {
+    text-decoration: underline;
+    color: #1565c0;
+}
+
+/* Responsive for tablets and below */
+@media (max-width: 991px) {
+    .login-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .login-image,
+    .login-form-wrapper {
+        width: 100%;
+        height: auto;
+    }
+
+    .login-image {
+        padding: 30px 0;
+    }
+
+    .login-form-wrapper {
+        padding: 20px;
+    }
+
+    .login-form {
+        padding: 30px;
+    }
+}

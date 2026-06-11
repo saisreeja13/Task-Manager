@@ -1,0 +1,101 @@
+/* Main Container */
+.contact-container {
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background-color: #fff;
+  }
+  
+  /* Header Section */
+  .contact-header {
+    padding: 10px 20px 20vh;
+  }
+  
+  .contact-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  
+  .contact-header p {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 30px;
+  }
+  
+  /* Form Styles */
+  .contact-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .contact-form input {
+    flex: 1 1 250px;
+    padding: 12px 16px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 14px;
+    outline: none;
+  }
+  
+  .contact-form button {
+    padding: 12px 32px;
+    border: none;
+    border-radius: 25px;
+    background-color: #6a1b9a;
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contact-form button:hover {
+    background-color: #6a1b9a;
+  }
+  
+  /* Info Section */
+  .contact-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #eee;
+    padding: 40px 20px;
+    border-top: 10px solid #6a1b9a;
+  }
+  
+  .info-card {
+    flex: 1 1 250px;
+    max-width: 300px;
+    margin: 20px;
+    text-align: center;
+  }
+  
+  .icon-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #6a1b9a;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+  }
+  
+  .info-card h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  
+  .info-card p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+  }
+  

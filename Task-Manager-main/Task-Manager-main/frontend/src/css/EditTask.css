@@ -1,0 +1,107 @@
+/* Container for the edit task form */
+.edit-task-containers {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading for the edit task page */
+.edit-task-heading {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: #6a1b9a;
+  margin-bottom: 30px;
+}
+
+/* Form styles */
+.edit-task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Label styling */
+.form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* Input fields */
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #6a1b9a;
+  outline: none;
+}
+
+/* Textarea field */
+.form-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.form-textarea:focus {
+  border-color: #6a1b9a;
+  outline: none;
+}
+
+/* Button group */
+.button-groups {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+/* Submit button */
+.submit-btns {
+  background-color: #6a1b9a;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btns:hover {
+  background-color: #4d1477;
+}
+
+/* Back button */
+.back-btns {
+  background-color: #f2f2f2;
+  color: #333;
+  border: none;
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.back-btns:hover {
+  background-color: #e0e0e0;
+}

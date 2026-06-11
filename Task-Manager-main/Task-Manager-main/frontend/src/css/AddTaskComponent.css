@@ -1,0 +1,102 @@
+.center-in-page {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    background: #f6f6f8;
+    padding: 40px 0px;
+  }
+  
+  .form-main {
+    background: #c0bebe;
+    padding: 0px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .form-main:hover {
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+  }
+  
+  .fs-3 {
+    font-weight: 600;
+    color: #6a1b9a;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  input[type="text"],
+  textarea,
+  input[type="date"] {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 16px;
+    width: 100%;
+    transition: border-color 0.3s ease;
+  }
+  
+  input[type="text"]:focus,
+  textarea:focus,
+  input[type="date"]:focus {
+    border-color: #6a1b9a;
+    outline: none;
+  }
+  
+  
+  textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .invalid-feedback {
+    font-size: 14px;
+    color: #d32f2f;
+    margin-top: 5px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  /* Priority radio buttons */
+  .form-check-inline {
+    margin-right: 1px;
+  }
+  
+  .form-check-label {
+    margin-left: 5px;
+    font-weight: 00;
+    color: #333;
+  }
+  
+  .form-check-input:checked {
+    background-color: #6a1b9a;
+    border-color: #6a1b9a;
+  }
+  
+  .form-check-input:focus {
+    border-color: #6a1b9a;
+    box-shadow: 0 0 0 0.2rem rgba(106, 27, 154, 0.25);
+  }
+  
+  button.btn-dark {
+    background-color: #6a1b9a;
+    border: none;
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    color: white;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+  }
+  
+  button.btn-dark:hover {
+    background-color: #4a148c;
+  }
+  

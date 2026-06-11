@@ -1,0 +1,142 @@
+.auth-page {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #f8f6ff, #e6d6f9);
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+
+.auth-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-left img {
+  width: 100%;
+  max-height: 95vh;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease;
+}
+
+.auth-left img:hover {
+  transform: scale(1.02);
+}
+
+.auth-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-form {
+  background: #ffffff;
+  padding: 50px 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.auth-form h2 {
+  text-align: center;
+  color: #6a1b9a;
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 35px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px 16px;
+  font-size: 15.5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fdfdfe;
+}
+
+.form-group input:focus {
+  border-color: #6a1b9a;
+  box-shadow: 0 0 0 3px rgba(106, 27, 154, 0.15);
+  outline: none;
+}
+
+.error-msg {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.btn-auth {
+  background-color: #6a1b9a;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 14px 0;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-auth:hover {
+  background-color: #4a148c;
+}
+
+.text-center {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14.5px;
+}
+
+.text-center a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.text-center a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .auth-page {
+    flex-direction: column;
+    gap: 0;
+    padding: 30px 15px;
+  }
+
+  .auth-left {
+    display: none;
+  }
+
+  .auth-right {
+    width: 100%;
+  }
+
+  .auth-form {
+    border-radius: 14px;
+    padding: 40px 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+}

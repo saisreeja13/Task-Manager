@@ -1,0 +1,77 @@
+.about-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 130px 30vh 20vh;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffffff;
+    font-size: 20vh;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  
+  .about-left {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+  }
+  
+  .about-heading {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  .about-paragraph {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+  
+  .about-cta {
+    font-size: 16px;
+    color: #3b2f43;
+    margin-top: 20px;
+  }
+  
+  .about-right {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .team-member {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .circle {
+    width: 40px;
+    height: 40px;
+    background-color: #6a1b9a;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  .team-info .role {
+    font-size: 13px;
+    color: #888;
+    display: block;
+  }
+  
+  .team-info .name {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 4px 0 0;
+    color: #3c3c3c;
+  }
+  
